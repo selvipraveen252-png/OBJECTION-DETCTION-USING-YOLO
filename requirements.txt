@@ -1,0 +1,14 @@
+ultralytics>=8.0.0
+opencv-python
+numpy
+pyyaml
+streamlit
+pandas
+plotly
+pillow
+torch
+torchvision
+torchaudio
+matplotlib
+scipy
+altair
